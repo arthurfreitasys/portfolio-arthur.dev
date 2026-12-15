@@ -6,7 +6,7 @@
   <title>Arthur Silva | Desenvolvedor Back-end Java &amp; Spring Boot</title>
   <meta name="description" content="Portfólio de Arthur Silva de Freitas, estudante de ADS na FATEC e estagiário de TI, com foco em desenvolvimento back-end Java e Spring Boot.">
   <meta property="og:title" content="Arthur Silva | Desenvolvedor Back-end Java e Spring Boot">
-  <meta property="og:description" content="Projetos em Java, Spring Boot, PostgreSQL, PHP e MySQL.">
+  <meta property="og:description" content="Projetos em Java, Spring Boot, Spring Security, JWT, PostgreSQL e SQL Server.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arthurfreitasys.github.io/portfolio-arthur.dev/">
   <meta property="og:image" content="https://arthurfreitasys.github.io/portfolio-arthur.dev/img-font/proj-portfolio.png">
@@ -102,7 +102,7 @@
               Olá, eu sou o Arthur<span class="title-accent">.</span>
             </h1>
             <p class="hero-lead">
-              Estudo Análise e Desenvolvimento de Sistemas na FATEC e foco em back-end com Java e Spring Boot. Hoje atuo como estagiário de TI na Faculdade Franco Montoro.
+              Estudo Análise e Desenvolvimento de Sistemas na FATEC com foco em back-end com Java e Spring Boot. Hoje atuo como estagiário de TI na Faculdade Franco Montoro.
             </p>
 
             <div class="hero-actions">
@@ -162,7 +162,7 @@
             </div>
             <h2 class="bento-title">Análise e Desenv. de Sistemas</h2>
             <p class="bento-sub">FATEC · Mogi Mirim, SP</p>
-            <p class="bento-desc">Modelagem de sistemas (UML), bancos de dados relacionais e desenvolvimento web.</p>
+            <p class="bento-desc">Graduação focada em desenvolvimento de software, bancos de dados, modelagem de sistemas UML e projetos práticos em equipe.</p>
           </article>
 
           <article class="bento-card bento-card-stack">
@@ -196,8 +196,8 @@
                 <span>Git</span>
               </li>
               <li class="stack-mini-item">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="" width="20" height="20">
-                <span>Swagger</span>
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="" width="20" height="20">
+                <span>Postman</span>
               </li>
             </ul>
           </article>
@@ -226,7 +226,7 @@
               Curso Análise e Desenvolvimento de Sistemas na FATEC de Mogi Mirim e trabalho como estagiário de TI na Faculdade Franco Montoro. No estágio, resolvo problemas de hardware e software no dia a dia da faculdade, inclusive demandas fora da minha área principal.
             </p>
             <p class="body-copy">
-              Nos meus estudos e projetos, foco em back-end com Java e Spring Boot. Construo APIs REST em camadas, trabalho com bancos relacionais como PostgreSQL e SQL Server, testo endpoints no Swagger e Postman e escrevo testes unitários com Mockito. Na faculdade, também desenvolvo em grupo um sistema de gestão escolar em PHP e MySQL para o Colégio Sanquim.
+              Nos meus estudos e projetos, foco em back-end com Java e Spring Boot. Construo APIs REST em camadas, trabalho com bancos relacionais como PostgreSQL e SQL Server, testo endpoints no Swagger e Postman e escrevo testes unitários com Mockito. Na faculdade, também desenvolvi em grupo a API de gestão escolar do Colégio Sanquim usando Java 17, Spring Boot, Spring Security com JWT e PostgreSQL.
             </p>
             <div class="about-facts">
               <span class="fact-item">Mogi Mirim / Mogi Guaçu, SP</span>
@@ -253,23 +253,23 @@
           <div class="project-featured-info">
             <div class="project-badges">
               <span class="badge badge-primary">Projeto em destaque</span>
-              <span class="mono-label">Out, 2026</span>
+              <span class="mono-label">Java 21 · Spring Boot</span>
             </div>
             <h3 class="project-title">LutaCerta - API</h3>
             <p class="project-desc">
-              API REST para gerenciar lutadores, eventos e lutas de MMA, dividida em <code>Controller → Service → Repository</code> com banco PostgreSQL no Supabase. Inclui regras de negócio entre entidades, documentação no Swagger e testes unitários da camada de serviço com Mockito.
+              API REST para organizar lutadores, eventos e lutas de MMA/UFC, pensada para evoluir para curadoria de confrontos. Usa <code>Controller → Service → Repository</code> com DTOs, MapStruct, paginação, tratamento global de erros (<code>@RestControllerAdvice</code>), Swagger e testes unitários com Mockito.
             </p>
             <ul class="pill-list" aria-label="Tecnologias da LutaCerta API">
-              <li class="tech-pill">Java</li>
+              <li class="tech-pill">Java 21</li>
               <li class="tech-pill">Spring Boot</li>
               <li class="tech-pill">Spring Data JPA</li>
               <li class="tech-pill">PostgreSQL</li>
+              <li class="tech-pill">MapStruct</li>
               <li class="tech-pill">Mockito</li>
               <li class="tech-pill">Swagger</li>
-              <li class="tech-pill">Postman</li>
             </ul>
             <div class="project-links">
-              <a class="link-arrow" href="https://github.com/arthurfreitasys" target="_blank" rel="noopener noreferrer">
+              <a class="link-arrow" href="https://github.com/arthurfreitasys/LutaCerta" target="_blank" rel="noopener noreferrer">
                 Ver código no GitHub
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 5l7 7-7 7"/>
@@ -284,28 +284,28 @@
               <div class="api-dots" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
-              <span class="api-window-title">LutaCerta API · Swagger / Test Runner</span>
+              <span class="api-window-title">LutaCerta API · Swagger / ./mvnw test</span>
             </div>
 
             <div class="api-tabs" role="tablist" aria-label="Endpoints da API">
-              <button type="button" class="api-tab is-active" role="tab" aria-selected="true" data-endpoint="get-lutas">
-                <span class="method method-get">GET</span> /api/lutas
+              <button type="button" class="api-tab is-active" role="tab" aria-selected="true" data-endpoint="post-lutadores">
+                <span class="method method-post">POST</span> /api/lutadores
               </button>
-              <button type="button" class="api-tab" role="tab" aria-selected="false" data-endpoint="post-eventos">
-                <span class="method method-post">POST</span> /api/eventos
+              <button type="button" class="api-tab" role="tab" aria-selected="false" data-endpoint="get-lutadores">
+                <span class="method method-get">GET</span> /api/lutadores
               </button>
               <button type="button" class="api-tab" role="tab" aria-selected="false" data-endpoint="mockito">
                 <span class="method method-test">TEST</span> Mockito
               </button>
             </div>
 
-            <pre class="api-code" id="api-code-output"><code><span class="code-status">HTTP/1.1 200 OK</span> · <span class="code-muted">PostgreSQL (Supabase)</span>
+            <pre class="api-code" id="api-code-output"><code><span class="code-status">HTTP/1.1 201 Created</span> · <span class="code-muted">PostgreSQL (Supabase)</span>
 {
-  "evento": "LutaCerta Night #12",
-  "camadas": "Controller -&gt; Service -&gt; Repository",
-  "lutas": [
-    { "id": 1, "categoria": "Peso Leve", "status": "AGENDADA" }
-  ]
+  "nome": "Carlos Prates",
+  "apelido": "The Nightmare",
+  "categoriaPeso": "MEIO_MEDIO",
+  "vitorias": 22, "derrotas": 6, "empates": 0,
+  "paisOrigem": "Brasil"
 }</code></pre>
           </div>
         </article>
@@ -322,22 +322,24 @@
             </div>
             <div class="showcase-body">
               <div class="project-badges">
-                <span class="badge badge-success">Projeto real para cliente</span>
-                <span class="mono-label">Maio, 2025 – Atual</span>
+                <span class="badge badge-success">Spring Security &amp; JWT</span>
+                <span class="mono-label">FATEC · 4º sem. ADS</span>
               </div>
-              <h3 class="project-title">Colégio Sanquim</h3>
+              <h3 class="project-title">Projeto Sanquim - API</h3>
               <p class="project-desc">
-                Sistema web de gestão escolar feito em grupo para centralizar a rotina de professores, alunos e gestores em um só lugar. Atuei no back-end em PHP e MySQL, nos diagramas UML e na documentação do projeto.
+                API REST de gestão escolar feita em grupo na FATEC com controle de acesso por perfis (Gestão, Professor e Aluno) usando Spring Security e JWT. Gerencia turmas, matrículas, chamadas, avaliações, notas e boletim, com MapStruct, Swagger e collection no Postman.
               </p>
-              <ul class="pill-list" aria-label="Tecnologias do Colégio Sanquim">
-                <li class="tech-pill">PHP</li>
-                <li class="tech-pill">MySQL</li>
-                <li class="tech-pill">HTML5</li>
-                <li class="tech-pill">CSS3</li>
-                <li class="tech-pill">UML</li>
+              <ul class="pill-list" aria-label="Tecnologias do Projeto Sanquim">
+                <li class="tech-pill">Java 17</li>
+                <li class="tech-pill">Spring Boot</li>
+                <li class="tech-pill">Spring Security</li>
+                <li class="tech-pill">JWT</li>
+                <li class="tech-pill">PostgreSQL</li>
+                <li class="tech-pill">MapStruct</li>
+                <li class="tech-pill">Swagger</li>
               </ul>
               <div class="project-links">
-                <a class="link-arrow" href="https://github.com/arthurfreitasys/colegioSanquim" target="_blank" rel="noopener noreferrer">
+                <a class="link-arrow" href="https://github.com/arthurfreitasys/ProjetoSanquim" target="_blank" rel="noopener noreferrer">
                   Ver código no GitHub
                   <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14M13 5l7 7-7 7"/>
@@ -401,7 +403,7 @@
             <ul class="tech-logo-grid tech-logo-grid-3" aria-label="Linguagens, frameworks e bancos de dados">
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
                   <span class="tech-logo-name">Java</span>
@@ -411,17 +413,17 @@
 
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
                   <span class="tech-logo-name">Spring Boot</span>
-                  <span class="tech-logo-role">APIs &amp; JPA</span>
+                  <span class="tech-logo-role">JPA · Mockito</span>
                 </div>
               </li>
 
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
                   <span class="tech-logo-name">PostgreSQL</span>
@@ -431,7 +433,7 @@
 
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
                   <span class="tech-logo-name">SQL Server</span>
@@ -441,21 +443,21 @@
 
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
-                  <span class="tech-logo-name">PHP</span>
-                  <span class="tech-logo-role">Back-end Web</span>
+                  <span class="tech-logo-name">HTML5</span>
+                  <span class="tech-logo-role">Marcação web</span>
                 </div>
               </li>
 
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
-                  <span class="tech-logo-name">MySQL</span>
-                  <span class="tech-logo-role">Banco de dados</span>
+                  <span class="tech-logo-name">CSS3</span>
+                  <span class="tech-logo-role">Estilização</span>
                 </div>
               </li>
             </ul>
@@ -466,17 +468,27 @@
             <ul class="tech-logo-grid" aria-label="Ferramentas de desenvolvimento">
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
-                  <span class="tech-logo-name">Git &amp; GitHub</span>
+                  <span class="tech-logo-name">Git</span>
                   <span class="tech-logo-role">Versionamento</span>
                 </div>
               </li>
 
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" width="32" height="32" class="icon-invert-dark">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">GitHub</span>
+                  <span class="tech-logo-role">Repositórios</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
                   <span class="tech-logo-name">Postman</span>
@@ -486,17 +498,7 @@
 
               <li class="tech-logo-card">
                 <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="Swagger" width="32" height="32" loading="lazy">
-                </div>
-                <div class="tech-logo-info">
-                  <span class="tech-logo-name">Swagger</span>
-                  <span class="tech-logo-role">Documentação</span>
-                </div>
-              </li>
-
-              <li class="tech-logo-card">
-                <div class="tech-icon-box">
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="32" height="32" loading="lazy">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="32" height="32">
                 </div>
                 <div class="tech-logo-info">
                   <span class="tech-logo-name">Figma</span>

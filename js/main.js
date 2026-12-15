@@ -76,28 +76,28 @@
     });
   }
 
-  // 4. Interactive LutaCerta API preview tabs
+  // 4. Interactive LutaCerta API preview tabs (baseado no repositorio LutaCerta)
   const ENDPOINT_SAMPLES = {
-    "get-lutas": `<span class="code-status">HTTP/1.1 200 OK</span> · <span class="code-muted">PostgreSQL (Supabase)</span>
+    "post-lutadores": `<span class="code-status">HTTP/1.1 201 Created</span> · <span class="code-muted">PostgreSQL (Supabase)</span>
 {
-  "evento": "LutaCerta Night #12",
-  "camadas": "Controller -&gt; Service -&gt; Repository",
-  "lutas": [
-    { "id": 1, "categoria": "Peso Leve", "status": "AGENDADA" }
-  ]
+  "nome": "Carlos Prates",
+  "apelido": "The Nightmare",
+  "categoriaPeso": "MEIO_MEDIO",
+  "vitorias": 22, "derrotas": 6, "empates": 0,
+  "paisOrigem": "Brasil"
 }`,
-    "post-eventos": `<span class="code-status">HTTP/1.1 201 Created</span> · <span class="code-muted">Spring Data JPA</span>
+    "get-lutadores": `<span class="code-status">HTTP/1.1 200 OK</span> · <span class="code-muted">?page=0&amp;size=10&amp;sort=nome,asc</span>
 {
-  "id": 14,
-  "nome": "LutaCerta Fight Night",
-  "local": "São Paulo, SP",
-  "validacao": "Regras de negócio aplicadas na camada Service"
+  "content": [
+    { "nome": "Carlos Prates", "categoria": "MEIO_MEDIO" }
+  ],
+  "mapper": "MapStruct (RequestDTO / ResponseDTO)",
+  "errors": "@RestControllerAdvice (400 / 404 / 500)"
 }`,
-    mockito: `<span class="code-status">PASSED</span> · <span class="code-muted">LutaServiceTest (JUnit + Mockito)</span>
-✓ deveCriarLutaQuandoLutadoresMesmaCategoria()   14ms
-✓ deveLancarExcecaoParaLutadoresIguais()          6ms
-✓ deveListarLutasPorEventoId()                    9ms
-Tests run: 3, Failures: 0, Skipped: 0`
+    mockito: `<span class="code-status">PASSED</span> · <span class="code-muted">./mvnw test (Mockito)</span>
+✓ LutaServiceTest     — regra de lutadores iguais
+✓ LutadorServiceTest  — remocao com historico
+✓ EventoServiceTest   — criacao, busca e atualizacao`
   };
 
   apiTabs.forEach((tab) => {

@@ -1000,6 +1000,10 @@ button {
   object-fit: contain;
 }
 
+[data-theme="dark"] .icon-invert-dark {
+  filter: invert(1);
+}
+
 .tech-logo-info {
   display: flex;
   flex-direction: column;
