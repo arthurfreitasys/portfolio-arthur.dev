@@ -1,55 +1,49 @@
-# Portfólio - Arthur Silva
+# Portfólio — Arthur Silva (`{Arthur. DEV}`)
 
-Meu portfólio pessoal desenvolvido para apresentar minha trajetória, habilidades e projetos como estudante de Análise e Desenvolvimento de Sistemas.
+Site pessoal para apresentar minha trajetória, experiência em TI, habilidades técnicas e projetos de desenvolvimento, com foco em back-end Java e Spring Boot.
 
-## Sobre o projeto
+**Acesse online:** https://arthurfreitasys.github.io/portfolio-arthur.dev/
 
-Este projeto foi criado com o objetivo de funcionar como minha vitrine profissional no GitHub e na web.  
-Nele, apresento um pouco sobre mim, minhas principais habilidades e alguns projetos que desenvolvi ou participei.
+## O que tem na página
 
-O site foi pensado com um design limpo, direto e profissional, buscando destacar minha identidade como desenvolvedor e facilitar a navegação para recrutadores, colegas e visitantes.
+- **Início:** apresentação direta, atalhos para GitHub, LinkedIn e currículo em PDF, além de um resumo em cards da minha atuação atual como Estagiário de TI (Faculdade Franco Montoro), graduação em ADS (FATEC Mogi Mirim) e stack principal.
+- **Sobre mim:** contexto sobre a faculdade, o estágio em suporte de TI e meu foco de estudos em APIs REST com Java e Spring Boot.
+- **Projetos:**
+  - **[LutaCerta - API](https://github.com/arthurfreitasys/LutaCerta):** API REST em Java 21 e Spring Boot para gerenciar lutadores, eventos e lutas de MMA/UFC, com preview interativo de endpoints (`POST`, `GET` paginado e suítes Mockito) direto no card.
+  - **[Projeto Sanquim - API](https://github.com/arthurfreitasys/ProjetoSanquim):** API REST de gestão escolar feita em grupo na FATEC com controle de acesso por perfis (`GESTAO`, `PROFESSOR` e `ALUNO`) usando Spring Security e JWT.
+  - **[Portfólio Pessoal](https://github.com/arthurfreitasys/portfolio-arthur.dev):** este site, prototipado no Figma e publicado no GitHub Pages.
+- **Habilidades técnicas:** separadas em *Linguagens, Frameworks e Bancos de Dados* (`Java`, `Spring Boot`, `PostgreSQL`, `SQL Server`, `HTML5`, `CSS3`) e *Ferramentas de desenvolvimento* (`Git`, `GitHub`, `Postman`, `Figma`).
+- **Contato:** e-mail com botão de cópia rápida (`arthur.freitasys@gmail.com`), currículo em PDF, LinkedIn e GitHub.
 
-## Objetivos
+## Recursos implementados
 
-- Apresentar meu perfil profissional
-- Mostrar minhas habilidades técnicas
-- Exibir projetos desenvolvidos
-- Reforçar minha presença online como desenvolvedor
+- Modo claro e modo escuro com preferência salva em `localStorage`.
+- Layout responsivo para desktop e mobile (com menu hambúrguer acessível).
+- Preview interativo de endpoints da `LutaCerta - API` em JavaScript puro.
+- Destaque automático da seção ativa no menu durante a rolagem.
+- Cópia rápida de e-mail para a área de transferência.
 
-## Tecnologias utilizadas
+## Stack do site
 
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- Figma
+- HTML5 semântico
+- CSS3 (CSS Variables, Grid e Flexbox)
+- JavaScript puro (sem frameworks ou etapa de build)
+- Devicon (ícones SVG) e Google Fonts (`Newsreader`, `Archivo`, `Geist Mono`)
+- Hospedagem no GitHub Pages
 
-## Estrutura do portfólio
+## Rodando localmente
 
-O site está dividido em seções principais:
+Como o projeto é estático, basta clonar o repositório e abrir o `index.html` com o **Live Server** no VS Code ou subir um servidor local:
 
-### Início
-Apresentação inicial com identidade visual, nome e atalhos para redes e currículo.
+```bash
+git clone https://github.com/arthurfreitasys/portfolio-arthur.dev.git
+cd portfolio-arthur.dev
+python -m http.server 4173
+```
 
-### Sobre mim
-Breve descrição sobre minha formação, perfil e objetivos na área de tecnologia.
+Depois, abra `http://localhost:4173` no navegador.
 
-### Habilidades
-Lista de tecnologias e ferramentas que fazem parte da minha trajetória de aprendizado e desenvolvimento.
+## Histórico de versões
 
-### Projetos
-Espaço dedicado à apresentação de projetos, com descrição e tecnologias utilizadas.
-
-## Projetos em destaque
-
-### Colégio Sanquim
-Sistema web para uma escola local, com foco em registro de frequência, notas de alunos e planejamento de aulas, promovendo organização e transparência entre professores, alunos e gestores.
-
-### Portfólio Pessoal
-Projeto desenvolvido para apresentar minhas habilidades, experiências e identidade visual como desenvolvedor.
-
-## Acesso ao projeto
-
-Você pode acessar o repositório por aqui:
-
-[portfolio-arthur.dev](https://arthurfreitasys.github.io/portfolio-arthur.dev/)
+- **`v1-antigo`:** primeira versão do portfólio, preservada como tag no Git.
+- **`main`:** redesign atualizado com foco em back-end Java/Spring Boot.
