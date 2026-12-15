@@ -1,4 +1,4 @@
-# Portfólio — Arthur Silva (`{Arthur. DEV}`)
+# Portfólio - Arthur Silva (`{Arthur. DEV}`)
 
 Site pessoal para apresentar minha trajetória, experiência em TI, habilidades técnicas e projetos de desenvolvimento, com foco em back-end Java e Spring Boot.
 
