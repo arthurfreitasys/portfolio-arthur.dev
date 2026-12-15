@@ -1,160 +1,576 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desenvolvedor | Arthur Silva</title>
-    <link rel="shortcut icon" href="img-font/logos/desenho 1.png" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="js/reveal.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arthur Silva | Desenvolvedor Back-end Java &amp; Spring Boot</title>
+  <meta name="description" content="Portfólio de Arthur Silva de Freitas, estudante de ADS na FATEC e estagiário de TI, com foco em desenvolvimento back-end Java e Spring Boot.">
+  <meta property="og:title" content="Arthur Silva | Desenvolvedor Back-end Java e Spring Boot">
+  <meta property="og:description" content="Projetos em Java, Spring Boot, PostgreSQL, PHP e MySQL.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arthurfreitasys.github.io/portfolio-arthur.dev/">
+  <meta property="og:image" content="https://arthurfreitasys.github.io/portfolio-arthur.dev/img-font/proj-portfolio.png">
+  <link rel="shortcut icon" href="img-font/logos/desenho%201.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,700&family=Geist+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body> 
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
 
-    <header>
-        <div class="button-logo"> 
-        <a href="#conteudoinicio">
-            <img class="logo-arthur-dev" src="img-font/logos/logopreta.png" alt="logo-arthur-dev">
-        </a>
-        <div class="trilho" id="trilho">
-            <div class="indicador" id="indicador"></div>
-        </div>
-        </div>
-        <button class="menu-hamburguer" id="menu-hamburguer" aria-label="abrir-menu">
-            <span></span>
-            <span></span>
-            <span></span>
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Arthur Dev — Início">
+        <span class="brand-brace" aria-hidden="true">{</span>
+        <span class="brand-stack">
+          <span class="brand-name">Arthur.</span>
+          <span class="brand-dev">DEV</span>
+        </span>
+        <span class="brand-brace" aria-hidden="true">}</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar modo escuro"
+          aria-pressed="false"
+          title="Alternar tema claro/escuro"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
         </button>
-        <nav class="nav-header" id="nav-header">
-         <ul class="links-nav">
-        <li><a href="#conteudosobre">Sobre</a></li>
-       <li><a href="#conteudohabilidades">Habilidades</a></li>
-       <li><a href="#conteudoprojetos">Projetos</a></li>
-         </ul>
-        </nav>
-        
-    </header>
 
-    <section class="conteudoinicio" id="conteudoinicio">
-    <div class="textocentralinicio efeito-texto-inicio" id="textocentralinicio">
-        <h2>Olá, eu sou o</h2>
-        <h1>Arthur.</h1>
-        <div class="sociais-logos">
-        <button><a href="https://github.com/arthurfreitasys"><img src="img-font/logos/botao/cta-1.png" alt="Github"></a></button>
-        <button><a href="img-font/ARTHUR_SILVA_CURRICULO.pdf"><img src="img-font/logos/botao/cta-2.png" alt="Download Curriculo"></a></button>
-        <button><a href="https://www.linkedin.com/in/arthurfreitasys/"><img src="img-font/logos/botao/cta.png" alt="Linkedin"></a></button>
+        <a class="btn btn-primary btn-sm header-cv" href="img-font/ARTHUR_SILVA_CURRICULO.pdf" target="_blank" rel="noopener noreferrer">
+          Baixar CV
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a class="mobile-link" href="#sobre">Sobre</a>
+        <a class="mobile-link" href="#projetos">Projetos</a>
+        <a class="mobile-link" href="#habilidades">Habilidades</a>
+        <a class="mobile-link" href="#contato">Contato</a>
+        <a class="btn btn-primary mobile-cv" href="img-font/ARTHUR_SILVA_CURRICULO.pdf" target="_blank" rel="noopener noreferrer">
+          Baixar Currículo (PDF)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero + Bento Summary -->
+    <section class="hero-band" id="inicio">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              Olá, eu sou o Arthur<span class="title-accent">.</span>
+            </h1>
+            <p class="hero-lead">
+              Estudo Análise e Desenvolvimento de Sistemas na FATEC e foco em back-end com Java e Spring Boot. Hoje atuo como estagiário de TI na Faculdade Franco Montoro.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projetos">
+                Ver Projetos
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/arthurfreitasys" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+                </svg>
+                GitHub
+              </a>
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/arthurfreitasys/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="avatar-frame">
+              <img
+                src="img-font/logos/avatar-arthur.png"
+                alt="Ilustração de Arthur Silva com notebook e adesivos de Java, Spring Boot, Banco de Dados, Git e API"
+                class="hero-avatar"
+                width="383"
+                height="303"
+              >
+            </div>
+          </div>
         </div>
-    </div>
-    <div class="desenhoinicio efeito-img-inicio" id="desenhoinicio">
-        <img src="img-font/logos/desenhao.png" alt="Desenho do Arthur">
-    </div>
+
+        <!-- Bento Summary Strip -->
+        <div class="bento-strip" aria-label="Resumo rápido de experiência, formação e stack">
+          <article class="bento-card">
+            <div class="bento-meta">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="mono-label">Jan, 2026 – Atual</span>
+            </div>
+            <h2 class="bento-title">Estagiário de TI</h2>
+            <p class="bento-sub">Faculdade Franco Montoro · Mogi Guaçu, SP</p>
+            <p class="bento-desc">Atendimento a usuários dos sistemas da faculdade e manutenção de computadores, notebooks, impressoras e projetores.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-meta">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+              <span class="mono-label">Jan, 2025 – Dez, 2027</span>
+            </div>
+            <h2 class="bento-title">Análise e Desenv. de Sistemas</h2>
+            <p class="bento-sub">FATEC · Mogi Mirim, SP</p>
+            <p class="bento-desc">Modelagem de sistemas (UML), bancos de dados relacionais e desenvolvimento web.</p>
+          </article>
+
+          <article class="bento-card bento-card-stack">
+            <div class="bento-meta">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+              <span class="mono-label">Foco Principal</span>
+            </div>
+            <h2 class="bento-title">Stack Back-end</h2>
+            <ul class="stack-mini-grid" aria-label="Principais tecnologias">
+              <li class="stack-mini-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" width="20" height="20">
+                <span>Java</span>
+              </li>
+              <li class="stack-mini-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="" width="20" height="20">
+                <span>Spring Boot</span>
+              </li>
+              <li class="stack-mini-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" width="20" height="20">
+                <span>PostgreSQL</span>
+              </li>
+              <li class="stack-mini-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="20" height="20">
+                <span>SQL Server</span>
+              </li>
+              <li class="stack-mini-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" width="20" height="20">
+                <span>Git</span>
+              </li>
+              <li class="stack-mini-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="" width="20" height="20">
+                <span>Swagger</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="conteudosobre" id="conteudosobre">
-<img src="img-font/foto-sobremim.png" alt="foto-pessoal-arthur">
-<div class="textosobremim efeito-txt-sobre" id="textosobremim">
-<h1>Sobre mim</h1>
-<p>Sou estudante de Análise e Desenvolvimento de Sistemas cursando o 3º semestre na FATEC, em busca da primeira oportunidade como Dev. <br> Sou uma pessoa proativa, curiosa e comprometida com o aprendizado contínuo, sempre em busca de aprimorar minhas habilidades.
-Tenho conhecimento em linguagem C, além de já ter desenvolvido projetos utilizando HTML e CSS. Também possuo inglês intermediário e experiência com edição de vídeo.
-</p>
-</div>
+    <!-- Sobre mim -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photo-wrap">
+            <img
+              src="img-font/eu.jpg"
+              alt="Foto de perfil de Arthur Silva"
+              class="about-photo"
+              width="320"
+              height="445"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="about-content">
+            <h2 class="section-title">Sobre mim</h2>
+            <p class="body-copy">
+              Curso Análise e Desenvolvimento de Sistemas na FATEC de Mogi Mirim e trabalho como estagiário de TI na Faculdade Franco Montoro. No estágio, resolvo problemas de hardware e software no dia a dia da faculdade, inclusive demandas fora da minha área principal.
+            </p>
+            <p class="body-copy">
+              Nos meus estudos e projetos, foco em back-end com Java e Spring Boot. Construo APIs REST em camadas, trabalho com bancos relacionais como PostgreSQL e SQL Server, testo endpoints no Swagger e Postman e escrevo testes unitários com Mockito. Na faculdade, também desenvolvo em grupo um sistema de gestão escolar em PHP e MySQL para o Colégio Sanquim.
+            </p>
+            <div class="about-facts">
+              <span class="fact-item">Mogi Mirim / Mogi Guaçu, SP</span>
+              <span class="fact-sep" aria-hidden="true">·</span>
+              <span class="fact-item">Inglês intermediário</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="conteudohabilidades" id="conteudohabilidades">
-    <div class="texto-habilidades efeito-txt-habilidades">
-        <h1>Habilidades</h1>
-        <h2>Desenvolvidas durante o curso de ADS e</h2>
-        <h2>por experiências passadas.</h2>
-    </div>
+    <!-- Projetos (Estilo Showcase) -->
+    <section class="section section-tinted" id="projetos">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Projetos</h2>
+          <p class="section-lead">
+            O que venho construindo nos estudos e na faculdade.
+          </p>
+        </div>
 
-    <div class="icones-habilidades efeito-icones-habilidades">
-        <figure class="skills">
-        <img src="img-font/logos/c-logo.png" alt="Linguagem C" width="100px" title="Linguagem de programação C">
-        <figcaption>C</figcaption>
-    </figure>
-        <figure class="skills">
-        <img src="img-font/logos/git.png" alt="Git" width="100px" title="Git">
-            <figcaption>Git</figcaption>
-    </figure>
-    <figure class="skills">
-        <img src="img-font/logos/html-logo.png" alt="HTML5" width="100px" title="HTML5">
-        <figcaption>HTML</figcaption>
-    </figure>
-    <figure class="skills">
-        <img src="img-font/logos/css-logo.png" alt="CSS" title="CSS">
-        <figcaption>CSS</figcaption>
-    </figure>
-    <figure class="skills">
-        <img src="img-font/logos/js-logo.png" alt="Java Script" title="JavaScript">
-        <figcaption>JavaScript</figcaption>    
-    </figure>
-    <figure class="skills">
-        <img src="img-font/logos/figma-logo.png" alt="Figma" title="Figma">
-        <figcaption>Figma</figcaption>    
-    </figure>
-    <figure class="skills">
-        <img src="img-font/logos/photoshop-logo.png" alt="Adobe Photoshop Pro" title="Adobe Photoshop Pro">
-        <figcaption>Photoshop</figcaption>
-    </figure>
-    <figure class="skills">
-        <img src="img-font/logos/premiere-logo.png" alt="Adobe Premiere Pro" title="Adobe Premiere Pro">
-        <figcaption>Premiere</figcaption>    
-    </figure>
-    </div>
+        <!-- Projeto Destaque: LutaCerta - API -->
+        <article class="project-featured">
+          <div class="project-featured-info">
+            <div class="project-badges">
+              <span class="badge badge-primary">Projeto em destaque</span>
+              <span class="mono-label">Out, 2026</span>
+            </div>
+            <h3 class="project-title">LutaCerta - API</h3>
+            <p class="project-desc">
+              API REST para gerenciar lutadores, eventos e lutas de MMA, dividida em <code>Controller → Service → Repository</code> com banco PostgreSQL no Supabase. Inclui regras de negócio entre entidades, documentação no Swagger e testes unitários da camada de serviço com Mockito.
+            </p>
+            <ul class="pill-list" aria-label="Tecnologias da LutaCerta API">
+              <li class="tech-pill">Java</li>
+              <li class="tech-pill">Spring Boot</li>
+              <li class="tech-pill">Spring Data JPA</li>
+              <li class="tech-pill">PostgreSQL</li>
+              <li class="tech-pill">Mockito</li>
+              <li class="tech-pill">Swagger</li>
+              <li class="tech-pill">Postman</li>
+            </ul>
+            <div class="project-links">
+              <a class="link-arrow" href="https://github.com/arthurfreitasys" target="_blank" rel="noopener noreferrer">
+                Ver código no GitHub
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
 
-    </section>
+          <!-- Mini-preview interativo de API / Swagger -->
+          <div class="api-preview" aria-label="Demonstração interativa dos endpoints da LutaCerta API">
+            <div class="api-topbar">
+              <div class="api-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="api-window-title">LutaCerta API · Swagger / Test Runner</span>
+            </div>
 
-    <section class="conteudoprojetos" id="conteudoprojetos">
-    <div class="texto-projetos efeito-txt-projetos">
-    <h1>Projetos</h1>
-    </div>
+            <div class="api-tabs" role="tablist" aria-label="Endpoints da API">
+              <button type="button" class="api-tab is-active" role="tab" aria-selected="true" data-endpoint="get-lutas">
+                <span class="method method-get">GET</span> /api/lutas
+              </button>
+              <button type="button" class="api-tab" role="tab" aria-selected="false" data-endpoint="post-eventos">
+                <span class="method method-post">POST</span> /api/eventos
+              </button>
+              <button type="button" class="api-tab" role="tab" aria-selected="false" data-endpoint="mockito">
+                <span class="method method-test">TEST</span> Mockito
+              </button>
+            </div>
 
-    <div class="bloco-proj">
-        <article class="card-projeto card1">
-            <img src="img-font/proj-sanquim 1.png" alt="Print do projeto do Colegio Sanquim" class="img-proj">
-            <h2>Colégio Sanquim</h2>
-            <p>Sistema web para escola local, que registra frequência, notas de alunos, planejamento de aulas, 
-                garantindo organização e transparência entre professores, alunos e gestores.</p>
-                <div class="tecnologias">
-             <img src="img-font/logos/html-logo.png" alt="HTML5" width="30px" title="HTML5">
-             <img src="img-font/logos/css-logo.png" alt="CSS" width="30px" title="CSS">
-             <img src="img-font/logos/js-logo.png" alt="Java Script" width="30px" title="JavaScript">
-             <img src="img-font/logos/figma-logo.png" alt="Figma" width="30px" title="Figma">
-             <img src="img-font/logos/git.png" alt="Git" width="30px" title="Git">
-                </div>
-       <a href="https://github.com/arthurfreitasys/colegioSanquim"><img src="img-font/logos/github-logo.png" width="35px" alt="Github" class="btn-github"></a>
-         </article>
-    <article class="card-projeto card2">
-            <img src="img-font/proj-portfolio.png" alt="Print do projeto de Portfólio" class="img-proj">
-            <h2>Portfólio Pessoal</h2>
-            <p>Um site de portfólio interativo desenvolvido para apresentar minhas habilidades e 
-                projetos como desenvolvedor. 
-                O projeto apresenta um design limpo e profissional.</p>
-                  <div class="tecnologias">
-             <img src="img-font/logos/html-logo.png" alt="HTML5" title="HTML5">
-             <img src="img-font/logos/css-logo.png" alt="CSS" title="CSS">
-             <img src="img-font/logos/js-logo.png" alt="Java Script" title="JavaScript">
-             <img src="img-font/logos/figma-logo.png" alt="Figma" title="Figma">
-             <img src="img-font/logos/git.png" alt="Git" title="Git">
-                </div>
-       <a href="https://github.com/arthurfreitasys/portfolio-arthur.dev"><img src="img-font/logos/github-logo.png" width="35px" alt="Github" class="btn-github"></a>
+            <pre class="api-code" id="api-code-output"><code><span class="code-status">HTTP/1.1 200 OK</span> · <span class="code-muted">PostgreSQL (Supabase)</span>
+{
+  "evento": "LutaCerta Night #12",
+  "camadas": "Controller -&gt; Service -&gt; Repository",
+  "lutas": [
+    { "id": 1, "categoria": "Peso Leve", "status": "AGENDADA" }
+  ]
+}</code></pre>
+          </div>
         </article>
+
+        <!-- Demais Projetos (2 colunas estilo tldraw Showcase) -->
+        <div class="showcase-grid">
+          <article class="showcase-card">
+            <div class="showcase-media">
+              <img
+                src="img-font/proj-sanquim%201.png"
+                alt="Interface do sistema web de gestão escolar Colégio Sanquim"
+                loading="lazy"
+              >
+            </div>
+            <div class="showcase-body">
+              <div class="project-badges">
+                <span class="badge badge-success">Projeto real para cliente</span>
+                <span class="mono-label">Maio, 2025 – Atual</span>
+              </div>
+              <h3 class="project-title">Colégio Sanquim</h3>
+              <p class="project-desc">
+                Sistema web de gestão escolar feito em grupo para centralizar a rotina de professores, alunos e gestores em um só lugar. Atuei no back-end em PHP e MySQL, nos diagramas UML e na documentação do projeto.
+              </p>
+              <ul class="pill-list" aria-label="Tecnologias do Colégio Sanquim">
+                <li class="tech-pill">PHP</li>
+                <li class="tech-pill">MySQL</li>
+                <li class="tech-pill">HTML5</li>
+                <li class="tech-pill">CSS3</li>
+                <li class="tech-pill">UML</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/arthurfreitasys/colegioSanquim" target="_blank" rel="noopener noreferrer">
+                  Ver código no GitHub
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="showcase-card">
+            <div class="showcase-media">
+              <img
+                src="img-font/proj-portfolio.png"
+                alt="Interface do Portfólio Pessoal de Arthur Silva"
+                loading="lazy"
+              >
+            </div>
+            <div class="showcase-body">
+              <div class="project-badges">
+                <span class="badge badge-neutral">Front-end &amp; UI</span>
+                <span class="mono-label">2026</span>
+              </div>
+              <h3 class="project-title">Portfólio Pessoal</h3>
+              <p class="project-desc">
+                Este site. Prototipei a interface no Figma e escrevi em HTML, CSS e JavaScript puro, com modo claro e escuro e hospedagem no GitHub Pages.
+              </p>
+              <ul class="pill-list" aria-label="Tecnologias do Portfólio Pessoal">
+                <li class="tech-pill">HTML5</li>
+                <li class="tech-pill">CSS3</li>
+                <li class="tech-pill">JavaScript</li>
+                <li class="tech-pill">Figma</li>
+                <li class="tech-pill">Git</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/arthurfreitasys/portfolio-arthur.dev" target="_blank" rel="noopener noreferrer">
+                  Ver código no GitHub
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
-    <footer class="rodape" id="rodape">
-    <a href="#conteudoinicio"><img src="img-font/logos/logo-dev-branca.png" alt="Logo Arthur Dev"></a>
-    <nav class="links-rodape">
-         <ul>
-        <li><a href="#conteudosobre">Sobre</a></li>
-       <li><a href="#conteudohabilidades">Habilidades</a></li>
-       <li><a href="#conteudoprojetos">Projetos</a></li>
-         </ul>
-        </nav>
-    </footer>
+    <!-- Habilidades com Logos Oficiais -->
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Habilidades técnicas</h2>
+          <p class="section-lead">
+            Principais tecnologias e ferramentas que uso nos projetos e na faculdade.
+          </p>
+        </div>
 
-    <script src="js/togglemode.js" ></script>
-    <script src="js/menuhamburguer.js"></script>
+        <div class="skills-subsections">
+          <div class="skills-block">
+            <h3 class="skills-block-title">Linguagens, Frameworks e Bancos de Dados</h3>
+            <ul class="tech-logo-grid tech-logo-grid-3" aria-label="Linguagens, frameworks e bancos de dados">
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">Java</span>
+                  <span class="tech-logo-role">Back-end</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">Spring Boot</span>
+                  <span class="tech-logo-role">APIs &amp; JPA</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">PostgreSQL</span>
+                  <span class="tech-logo-role">Supabase</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">SQL Server</span>
+                  <span class="tech-logo-role">Banco de dados</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">PHP</span>
+                  <span class="tech-logo-role">Back-end Web</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">MySQL</span>
+                  <span class="tech-logo-role">Banco de dados</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills-block">
+            <h3 class="skills-block-title">Ferramentas de desenvolvimento</h3>
+            <ul class="tech-logo-grid" aria-label="Ferramentas de desenvolvimento">
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">Git &amp; GitHub</span>
+                  <span class="tech-logo-role">Versionamento</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">Postman</span>
+                  <span class="tech-logo-role">Testes de API</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="Swagger" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">Swagger</span>
+                  <span class="tech-logo-role">Documentação</span>
+                </div>
+              </li>
+
+              <li class="tech-logo-card">
+                <div class="tech-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="32" height="32" loading="lazy">
+                </div>
+                <div class="tech-logo-info">
+                  <span class="tech-logo-name">Figma</span>
+                  <span class="tech-logo-role">Prototipação</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section section-tinted" id="contato">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <h2 class="section-title">Vamos conversar?</h2>
+            <p class="body-copy">
+              Busco oportunidades como estagiário ou desenvolvedor júnior em back-end (Java / Spring Boot). Se quiser falar sobre uma vaga ou projeto, pode mandar um e-mail ou chamar no LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-chip">
+              <a class="email-address" href="mailto:arthur.freitasys@gmail.com">arthur.freitasys@gmail.com</a>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-email="arthur.freitasys@gmail.com">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span id="copy-email-label">Copiar e-mail</span>
+              </button>
+            </div>
+
+            <div class="contact-links">
+              <a class="btn btn-primary" href="img-font/ARTHUR_SILVA_CURRICULO.pdf" target="_blank" rel="noopener noreferrer">
+                Baixar Currículo (PDF)
+              </a>
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/arthurfreitasys/" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/arthurfreitasys" target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#inicio" aria-label="Arthur Dev — Início">
+        <span class="brand-brace" aria-hidden="true">{</span>
+        <span class="brand-stack">
+          <span class="brand-name">Arthur.</span>
+          <span class="brand-dev">DEV</span>
+        </span>
+        <span class="brand-brace" aria-hidden="true">}</span>
+      </a>
+      <nav aria-label="Links do rodapé">
+        <ul class="footer-links">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Arthur Silva de Freitas</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
